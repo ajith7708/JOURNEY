@@ -1,0 +1,405 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:black;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+.overall-container{
+    padding:none;
+    color:white;
+}
+.navbar-main{
+    position:fixed;
+    z-index: 999;
+    width:100%;
+    background-color: #302c2c!important;
+     animation: navtop 1s ease forwards;
+}
+@keyframes navtop {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.nav-container  a{
+    color: white !important;
+    font-weight: 800;
+    font-size: 25px;
+    font: sans-serif; 
+}
+.nav-bar a {
+    text-decoration: none;
+    color: white!important;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 5px 15px!important;
+    border-radius: 30px;
+    transition: 0.4s ease;
+    text-transform: uppercase;
+}
+.nav-bar a:hover {
+    background: white;
+    color: #111!important;
+    transform: translateY(-2px);
+    border-bottom: 2px solid green;
+}
+.nav-container a span{
+    color:lightgreen;
+}
+.home-page{
+    min-height: 100vh;
+    width:100%;
+      background:linear-gradient( rgba(0,0,0,0.4), rgba(0,0,0,0.15)), url(./Himalayan\ image.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.home-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 300px;
+    color:white;
+    animation-name: home;
+    animation-duration: 1s;
+    animation-timing-function:linear;
+    transition: all 1s;
+}
+@keyframes home {
+    from{
+        transform: translateY(100px);
+        opacity: 0;
+    }to{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+    
+}
+.home-content h2{
+    font-size: 80px;
+    font-weight: 900;
+}
+.home-content h2 span{
+    color:lightgreen
+}
+.home-content h1{
+    font-size: 60px;
+    font-weight: 700;
+}
+.home-content p{
+    font-size: 20px;
+}
+.home-content button{
+    border: none;
+    border-radius: 30px;
+    height:40px;
+    width:150px;
+    font-size: 18px ;
+    font-weight: 700;
+}
+.home-content button a{
+    text-decoration: none;
+    color:#030303;
+}
+.home-content button:hover{
+    transform: translateX(5px);
+}
+.how-journey{
+   padding:50px 250px;
+}
+.how-journey h3{
+    font-size: 40px;
+}
+.how-journey h1{
+    font-size: 60px;
+}
+.journey-image{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 50px;
+}
+.image-card {
+    width: 580px;
+    height: 400px;
+    border-radius: 15px;
+    overflow: hidden;
+    animation: leftside 2s ease forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+@keyframes leftside {
+    from{
+         transform:translateX(-150%);
+         opacity: 0;
+    }to{
+        transform:translateX(0);
+         opacity: 1;
+    }
+}
+.journey-image-2 .image-card{
+     animation: rightside 2s ease forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+@keyframes rightside {
+    from{
+         transform:translateX(150%);
+         opacity: 0.5;
+    }to{
+        transform:translateX(0);
+         opacity: 1;
+    }
+}
+.journey-content{
+      animation: rightside 2s ease forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+.journey-image-2 .journey-content{
+     animation: leftside 2s ease forwards;
+     animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+}
+
+.image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.7s linear;
+        cursor: pointer; 
+}
+.image-card:hover img {
+    transform: scale(1.3);
+}
+.journey-content h1{
+    color:rgb(181, 81, 114);
+    font-weight: 700;
+    font-size: 50px;
+}
+.journey-content p{
+    font-size: 17px;
+}
+.journey-content span{
+    padding:5px 15px;
+    border:2px solid white;
+    border-radius: 20px;
+    margin:5px;
+    font-weight: bold;
+}
+.journey-content span:hover{
+    background-color: white;
+    color:black;  
+}
+.trip-planner{
+    padding:50px 0px 0px 200px
+}
+.trip-planner p{
+    font-size :35px;
+}
+.trip-planner h1{
+    font-size: 60px;
+    padding-bottom: 40px;
+}
+.trip-content {
+    display: flex;
+    flex-wrap: wrap;
+   justify-content: space-evenly;
+    gap: 20px;
+    padding-bottom:50px;
+}
+.trip-box{
+    background: #030303;
+    border: 1px solid #ffffff;
+    border-radius: 19px;
+    padding: 27px 16px;
+    min-height: 445px;
+    width:600px;
+    transition: 0.4s ease;
+}
+.trip-box:hover{
+    box-shadow:0 0 25px rgba(137, 28, 84, 0.35),0 0 45px rgba(255, 0, 130, 0.18);
+    transform: translateY(-4px);
+}
+.trip-box h3 {
+    font-weight: 700;
+    margin: 0 16px 24px;
+}
+.preference {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 3px;
+    border-bottom: 2px solid #777;
+    font-weight: 500;
+}
+.create-btn {
+    margin: 40px 0px;
+    padding: 11px 12px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: black;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.create-btn span {
+    font-size: 17px;
+    vertical-align: -1px;
+}
+.create-btn:hover {
+    background: #0c17e8;
+    color: white;
+    transform: translateX(5px);
+}
+.plan-label {
+    font-size: 20px; 
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+.plan-box {
+    background: #030303;
+    border: 1px solid #ffffff;
+    border-radius: 19px;
+    padding: 27px 16px;
+    min-height: 445px;
+    width:600px;
+    transition: 0.4s ease;
+}
+.plan-box:hover {
+    box-shadow:0 0 25px rgba(137, 28, 84, 0.35),0 0 45px rgba(255, 0, 130, 0.18);
+    transform: translateY(-4px);
+}
+.plan-box h2 {
+    font-weight: 700;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #777;
+}
+.day {
+    display: flex;
+    gap: 20px;
+    padding: 10px 0;
+    border-bottom: 2px solid #777;
+}
+.day-number {
+    font-size: 20px;
+    font-weight: 400;
+    padding-top: 1px;
+}
+
+.day-details h4 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 1px;
+}
+
+.day-details p {
+    font-size: 15px;
+    color: #c7c7c7;
+    font-weight: 300;
+    line-height: 2;
+}
+/* mraia query home page */
+@media only screen and (min-width:700px) and (max-width:900px){
+     .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+.home-content{
+    padding-left: 20px;
+}
+
+    .how-journey{
+   padding:50px 70px;
+}
+.how-journey h3{
+    font-size: 30px;
+}
+.how-journey h1{
+    font-size: 50px;
+}
+.journey-image-2{
+    flex-direction: column-reverse;
+}
+.trip-planner{
+    padding:50px 0px 0px 100px
+}
+.trip-planner p{
+    font-size :30px;
+}
+.trip-planner h1{
+    font-size: 40px;
+}
+}
+/* mobile */
+@media only screen and (min-width:300px) and (max-width:600px){
+    .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+    .home-content{
+    padding: 150px 20px;
+}
+.home-content h2{
+    font-size: 60px;
+    font-weight: 700;
+}
+.home-content h1{
+    font-size: 40px;
+    font-weight: 700;
+}
+.home-content p{
+    font-size: 18px;
+}
+    .how-journey{
+   padding:50px 20px;
+}
+.how-journey h3{
+    font-size: 25px;
+}
+.how-journey h1{
+    font-size: 35px;
+}
+.journey-image-2{
+    flex-direction: column-reverse;
+}
+.journey-image{
+    gap: 30px;
+    padding: 15px;
+}
+.journey-content span{
+    display: inline-block;
+}
+.image-card {
+    width:300px;
+    height: 400px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.trip-planner{
+    padding:50px 0px 0px 20px;
+}
+.trip-planner p{
+    font-size :25px;
+}
+.trip-planner h1{
+    font-size: 35px;
+}
+.trip-content{
+    padding:10px;
+}
+}
+

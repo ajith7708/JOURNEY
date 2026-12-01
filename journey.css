@@ -1,0 +1,385 @@
+body{
+    scroll-behavior: smooth;
+}
+.navbar-main{
+    position:fixed;
+    z-index: 999;
+    width:100%;
+    background-color: #302c2c!important;
+     animation: navtop 2s ease forwards;
+}
+@keyframes navtop {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.nav-container  a{
+    color: white !important;
+    font-weight: 800;
+    font-size: 25px;
+    font: sans-serif; 
+}
+.nav-bar a {
+    text-decoration: none;
+    color: white!important;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 5px 15px!important;
+    border-radius: 30px;
+    transition: 0.4s ease;
+    text-transform: uppercase;
+}
+.nav-bar a:hover {
+    background: white;
+    color: #111!important;
+    transform: translateY(-2px);
+    border-bottom: 2px solid green;
+}
+.nav-container a span{
+    color:lightgreen
+}
+.journey{
+    width: 100%;
+    height: 100vh;
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    background:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.15)),url("./background-journey.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.journey-content {
+    max-width: 750px;
+    animation:top 1.5s ease;
+}
+@keyframes top {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.small-title {
+    color:lightgreen;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+.journey h1 {
+    line-height: 1.1;
+    font-weight: 800;
+    font-size: 80px;
+    letter-spacing: 3px;
+    color: white;
+}
+.journey-text {
+    max-width: 480px;
+    color: #ddd;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.journey-btn {
+    text-decoration: none;
+    display: inline-block;
+    background-color: #b7e4a8;
+    color: #101510;
+    padding: 15px 20px;
+    font-size: 15px;
+    border-radius: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.4s;
+}
+.journey-btn:hover {
+    background: white;
+    transform: translateY(-5px);
+}
+.explain-journey {
+    padding: 130px 140px;
+    display:flex;
+    justify-content:center;
+    gap: 80px;
+    align-items: center;
+}
+.explain-left p {
+    color: green;
+    letter-spacing: 4px;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.explain-left h2 {
+    font-size:50px;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.explain-right p {
+    font-size: 18px;
+    color:black;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.explain-right a {
+    display: inline-block;
+    text-decoration: none;
+    margin-top: 15px;
+    color:green;
+    font-size: 15px;
+    font-weight:bold;
+    letter-spacing: 2px;
+    border-bottom: 1px solid green;
+}
+.experiences{
+    padding: 80px 130px;
+    background: #101512;
+}
+
+.experience-head h2 {
+    font-size:50px;
+    color:white;
+    text-align:center;
+    padding:40px 10px
+}
+
+.experience-head p {
+    color:lightgreen;
+    font-size: 25px;
+    line-height: 1.8;
+    text-align:center;
+}
+.experience-flex {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.experience-card {
+    height: 420px;
+    width:500px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: end;
+    background-position: center;
+    background-size: cover;
+    transition: 0.6s;
+}
+.experience-card:hover {
+    transform: translateY(-10px);
+}
+.beach {
+    background-image: url("./Journey-beach.jpg");
+}
+.nature {
+    background-image: url("./Journey-nature.jpg");
+}
+.culture {
+    background-image: url("./tamil-culture-journey.webp");
+}
+.adventure {
+    background-image: url("./adventure.jpg");
+}
+.card-content {
+    position: relative;
+    z-index: 1;
+    transition: 0.5s;
+    background-color: rgba(0, 0, 0, 0.1);
+    width: 100%;
+     padding:0px 35px;
+}
+.experience-card:hover .card-content {
+    transform: translateY(-10px);
+}
+
+.card-content span {
+    color:red;
+    font-size: 15px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+.card-content h3 {
+    font-size: 35px;
+    margin: 10px 0;
+    color:white;
+}
+.card-content p {
+    font-size: 18px;
+    padding-bottom: 10px;
+    color:white;
+    font-weight: 700;
+    line-height: 1.8;
+}
+.card-content a {
+    font-size: 18px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color:lightgreen;
+    text-decoration: none;
+}
+.timeline {
+    padding: 130px 130px;
+}
+.timeline-heading {
+    text-align: center;
+    margin-bottom: 80px;
+}
+.timeline-heading p{
+    color:green;
+    font-size: 25px;
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+.timeline-heading h2 {
+    font-size: 50px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+.timeline-container{
+    display: flex;
+    justify-content:space-around;
+    flex-wrap: wrap;
+}
+.timeline-item {
+    display: flex;
+    gap: 35px;
+    margin-bottom: 50px;
+}
+.timeline-number {
+    width: 70px;
+    height: 70px;
+    border: 1px solid green;
+    background: #080b0a;
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 18px;
+    transition: 0.4s;
+}
+.timeline-number:hover {
+    background: #b7e4a8;
+    color: black;
+    transform: scale(1.1);
+}
+.timeline-content h3 {
+    font-size: 25px;
+    padding-bottom: 5px;
+}
+.timeline-content p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.7;
+}
+.bottom-journey {
+    min-height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+     background:linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.15)), url("./bottom-journey.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.bottom-content p {
+    color:white;
+    letter-spacing: 4px;
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+.bottom-content h2 {
+    font-size:80px;
+    line-height: 1.2;
+    margin-bottom: 35px;
+    color: white;
+    font-weight: 900;
+}
+.bottom-content a {
+    display: inline-block;
+    padding: 15px 20px;
+    background: #b7e4a8;
+    color: black;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.4s;
+}
+.bottom-content a:hover {
+    transform: translateY(-5px);
+}
+
+/* media queries */
+@media only screen and (min-width:700px) and (max-width: 900px) {
+     .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+    .journey-content h1 {
+        font-size: 50px;
+    }
+    .intro {
+        gap: 35px;
+        padding: 100px 7%;
+    }
+    .experiences,
+    .timeline {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+}
+@media only screen and (min-width:300px) and (max-width: 600px) {
+    .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+    .journey-content h1 {
+        font-size: 40px;
+    }
+    .intro {
+        gap: 35px;
+        padding: 100px 7%;
+    }
+    .explain-journey {
+        /* flex-direction: column; */
+            flex-wrap:wrap;
+        padding: 20px 7%;
+    }
+    .explain-left h2{
+        font-size: 45px;
+    }
+    .experiences,
+    .timeline {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+    .experience-head h2 {
+        font-size: 35px;
+    }
+    .timeline-container iframe{
+        width:300px;
+        height:400px;
+        padding: 0px 10px;
+    }
+    .bottom-content h2{
+        font-size: 45px;
+        padding: 5px;
+    }
+    .bottom-content a{
+        padding: 10px;
+    }
+}
